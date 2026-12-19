@@ -17,21 +17,21 @@
 <text x="48" y="56.0" font-size="11" fill="#57606a" text-anchor="end">5</text>
 <line x1="59.9" y1="52" x2="59.9" y2="356" stroke="#e8e4dc"/>
 <text x="59.9" y="374" font-size="11" fill="#57606a" text-anchor="middle">2026-05</text>
-<line x1="149.7" y1="52" x2="149.7" y2="356" stroke="#e8e4dc"/>
-<text x="149.7" y="374" font-size="11" fill="#57606a" text-anchor="middle">2026-06</text>
-<line x1="236.6" y1="52" x2="236.6" y2="356" stroke="#e8e4dc"/>
-<text x="236.6" y="374" font-size="11" fill="#57606a" text-anchor="middle">2026-07</text>
-<line x1="326.4" y1="52" x2="326.4" y2="356" stroke="#e8e4dc"/>
-<text x="326.4" y="374" font-size="11" fill="#57606a" text-anchor="middle">2026-08</text>
-<line x1="416.2" y1="52" x2="416.2" y2="356" stroke="#e8e4dc"/>
-<text x="416.2" y="374" font-size="11" fill="#57606a" text-anchor="middle">2026-09</text>
-<line x1="503.1" y1="52" x2="503.1" y2="356" stroke="#e8e4dc"/>
-<text x="503.1" y="374" font-size="11" fill="#57606a" text-anchor="middle">2026-10</text>
-<line x1="592.9" y1="52" x2="592.9" y2="356" stroke="#e8e4dc"/>
-<text x="592.9" y="374" font-size="11" fill="#57606a" text-anchor="middle">2026-11</text>
-<line x1="679.8" y1="52" x2="679.8" y2="356" stroke="#e8e4dc"/>
-<text x="679.8" y="374" font-size="11" fill="#57606a" text-anchor="middle">2026-12</text>
-<path d="M 56.0 295.2 H 56.0 V 234.4 H 57.8 V 173.6 H 59.1 V 112.8 H 109.4 V 52.0 H 142.8 V -8.8 H 148.6 V -69.6 H 156.6 V -130.4 H 193.6 V -191.2 H 203.5 V -252.0 H 212.1 V -312.8 H 214.1 V -373.6 H 214.5 V -434.4 H 217.2 V -495.2 H 221.1 V -556.0 H 229.9 V -616.8 H 232.6 V -677.6 H 232.9 V -738.4 H 234.7 V -799.2 H 237.4 V -860.0 H 242.9 V -920.8 H 243.1 V -981.6 H 247.0 V -1042.4 H 261.0 V -1103.2 H 261.2 V -1164.0 H 270.4 V -1224.8 H 277.9 V -1285.6 H 278.6 V -1346.4 H 278.7 V -1407.2 H 280.5 V -1468.0 H 295.6 V -1528.8 H 298.7 V -1589.6 H 302.1 V -1650.4 H 306.4 V -1711.2 H 320.4 V -1832.8 H 323.3 V -1893.6 H 340.7 V -1954.4 H 352.2 V -2015.2 H 363.8 V -2076.0 H 372.5 V -2136.8 H 375.4 V -2197.6 H 378.3 V -2136.8 H 389.9 V -2197.6 H 395.7 V -2258.4 H 405.3 V -2380.0 H 413.3 V -2440.8 H 419.0 V -2501.6 H 424.8 V -2562.4 H 427.7 V -2623.2 H 436.4 V -2684.0 H 448.0 V -2744.8 H 453.8 V -2805.6 H 462.5 V -2927.2 H 482.8 V -2866.4 H 494.4 V -2927.2 H 535.0 V -2988.0 H 651.1 V 356.0 H 732.0" fill="none" stroke="#c8a876" stroke-width="2.5" stroke-linejoin="round"/>
+<line x1="149.3" y1="52" x2="149.3" y2="356" stroke="#e8e4dc"/>
+<text x="149.3" y="374" font-size="11" fill="#57606a" text-anchor="middle">2026-06</text>
+<line x1="235.9" y1="52" x2="235.9" y2="356" stroke="#e8e4dc"/>
+<text x="235.9" y="374" font-size="11" fill="#57606a" text-anchor="middle">2026-07</text>
+<line x1="325.3" y1="52" x2="325.3" y2="356" stroke="#e8e4dc"/>
+<text x="325.3" y="374" font-size="11" fill="#57606a" text-anchor="middle">2026-08</text>
+<line x1="414.7" y1="52" x2="414.7" y2="356" stroke="#e8e4dc"/>
+<text x="414.7" y="374" font-size="11" fill="#57606a" text-anchor="middle">2026-09</text>
+<line x1="501.3" y1="52" x2="501.3" y2="356" stroke="#e8e4dc"/>
+<text x="501.3" y="374" font-size="11" fill="#57606a" text-anchor="middle">2026-10</text>
+<line x1="590.7" y1="52" x2="590.7" y2="356" stroke="#e8e4dc"/>
+<text x="590.7" y="374" font-size="11" fill="#57606a" text-anchor="middle">2026-11</text>
+<line x1="677.2" y1="52" x2="677.2" y2="356" stroke="#e8e4dc"/>
+<text x="677.2" y="374" font-size="11" fill="#57606a" text-anchor="middle">2026-12</text>
+<path d="M 56.0 295.2 H 56.0 V 234.4 H 57.8 V 173.6 H 59.1 V 112.8 H 109.2 V 52.0 H 142.4 V -8.8 H 148.2 V -69.6 H 156.1 V -130.4 H 193.1 V -191.2 H 202.9 V -252.0 H 211.4 V -312.8 H 213.4 V -373.6 H 213.8 V -434.4 H 216.5 V -495.2 H 220.4 V -556.0 H 229.1 V -616.8 H 231.9 V -677.6 H 232.1 V -738.4 H 233.9 V -799.2 H 236.7 V -860.0 H 242.1 V -920.8 H 242.4 V -981.6 H 246.2 V -1042.4 H 260.2 V -1103.2 H 260.3 V -1164.0 H 269.5 V -1224.8 H 276.9 V -1285.6 H 277.7 V -1346.4 H 277.7 V -1407.2 H 279.6 V -1468.0 H 294.6 V -1528.8 H 297.7 V -1589.6 H 301.0 V -1650.4 H 305.4 V -1711.2 H 319.3 V -1832.8 H 322.2 V -1893.6 H 339.5 V -1954.4 H 351.0 V -2015.2 H 362.6 V -2076.0 H 371.2 V -2136.8 H 374.1 V -2197.6 H 376.9 V -2136.8 H 388.5 V -2197.6 H 394.3 V -2258.4 H 403.8 V -2380.0 H 411.8 V -2440.8 H 417.5 V -2501.6 H 423.3 V -2562.4 H 426.1 V -2623.2 H 434.8 V -2684.0 H 446.4 V -2744.8 H 452.1 V -2805.6 H 460.8 V -2927.2 H 481.0 V -2866.4 H 492.6 V -2927.2 H 533.0 V -2988.0 H 648.6 V 356.0 H 732.0" fill="none" stroke="#c8a876" stroke-width="2.5" stroke-linejoin="round"/>
 <circle cx="732.0" cy="356.0" r="4" fill="#c8a876"/>
 <text x="724.0" y="346.0" font-size="13" font-weight="600" fill="#24292f" text-anchor="end">0 stars</text>
 </svg>
